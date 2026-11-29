@@ -1,144 +1,153 @@
-.card-detail-box {
-  /* border: 1px solid #ddd; */
-  min-height: 107px;
-  margin-bottom: 20px;
-  border-radius: 10px;
-  border-top: none;
+.card-link-wrapper {
+  display: block;
+  height: 100%;
+  text-decoration: none !important;
+  color: inherit;
 }
-.special-festival {
-  border: 10px solid snow;
-}
-.img-card {
-  position: relative;
+
+/* Visa Program Cards */
+.visa-program-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e6e4d8;
+  border-radius: 12px;
   overflow: hidden;
-  border-radius: 8px;
-  box-shadow: 2px 2px 5px grey;
+  box-shadow: 0 4px 14px rgba(34, 34, 24, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-.img-card:hover {
-  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+.visa-program-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--theme-color);
+  box-shadow: 0 12px 26px rgba(91, 90, 37, 0.14);
 }
-.img-card .caption {
-  position: absolute;
-  bottom: 0px;
+
+.visa-flag-wrap {
   width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #f6f6f2;
+  border-bottom: 1px solid #efeee6;
 }
 
-.img-card .caption p {
-  margin-bottom: 10px;
-  padding-left: 10px;
-  color: #fff;
+.visa-flag-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.visa-program-card:hover .visa-flag-img {
+  transform: scale(1.04);
+}
+
+.visa-card-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px;
+}
+
+.visa-card-title {
+  margin: 0;
   font-size: 17px;
-  font-weight: 400;
-  text-shadow: 0px 0px 20px #000;
-}
-.caption-text {
-  text-align: center;
-}
-
-.img-card-item {
-  border-radius: 8px;
-  transition: transform 0.5s;
-  width: 100%;
-  height: 246px;
-}
-
-.img-card-item-hover:hover {
-  transform: scale(1.08);
-}
-
-.card-label {
-  position: absolute;
-  top: 40%;
-  left: 0px;
-  right: 0px;
-  text-align: center;
-}
-
-.card-label span {
-  /* background-color: rgba(0, 0, 0, 0.5); */
-  background-image: var(--grad-theme-color);
-  padding: 10px 20px;
-  font-size: 20px;
-  /* border: solid gold 2px; */
-  border-radius: 5px;
-  color: #fff;
   font-weight: 700;
+  color: #2f2e24;
+  line-height: 1.3;
 }
 
-.img-detail-card {
-  position: relative;
-  background-color: #fff;
-  border-radius: 8px;
-  box-shadow: 1px 3px 3px 0 #3333;
-  border: 1px solid #ddd;
-  cursor: pointer;
-  margin: 10px auto;
-}
-.img-detail-card img {
-  border: none !important;
-  height: 145px !important;
-}
-.img-detail-card .caption {
-  position: absolute;
-  bottom: 2%;
-  width: 100%;
-  padding: 0 7px;
-}
-.img-detail-card .caption-text-left {
-  float: left;
-  background: var(--border-line);
-  color: #fff;
-  font-weight: 700;
-  padding: 1px 5px;
-  border-radius: 3px;
+.visa-card-subtitle {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #6b6a58;
 }
 
-.img-detail-card .caption-text-right {
-  float: right;
-  padding-right: 15px;
-  background: var(--border-line);
-  color: #fff;
-  font-weight: 700;
-  padding: 1px 5px;
-  border-radius: 3px;
-}
-
-.card-date {
-  color: var(--theme-color);
+.visa-card-cta {
+  flex-shrink: 0;
   font-size: 13px;
   font-weight: 600;
-  padding: 4px 10px 2px 8px;
-  margin-bottom: 0px;
+  color: #6c6a2d;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: rgba(148, 145, 65, 0.1);
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.card-heading {
-  padding: 0px 10px 2px 8px;
-  margin-bottom: 0px;
+.visa-program-card:hover .visa-card-cta {
+  background: #6c6a2d;
+  color: #ffffff;
+}
+
+/* Service Cards */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e6e4d8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(34, 34, 24, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--theme-color);
+  box-shadow: 0 12px 26px rgba(91, 90, 37, 0.12);
+}
+
+.service-img-wrap {
+  height: 190px;
+  padding: 16px;
+  background: #fafaf6;
+  border-bottom: 1px solid #efeee6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-card-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.service-card-body {
+  padding: 16px 18px 20px;
+  flex: 1;
+}
+
+.service-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
   font-size: 17px;
-  font-weight: 600;
-  line-height: 22px;
-  cursor: pointer;
-  color: #4d4643;
-}
-.card-heading:hover {
-  color: var(--theme-color);
+  font-weight: 700;
+  color: #2f2e24;
+  line-height: 1.3;
 }
 
-.card-heading i {
-  color: var(--theme-color);
+.service-card:hover .service-card-heading {
+  color: #5b5a25;
 }
 
-.card-rupee {
-  padding: 0px 10px 5px 8px;
-  margin-bottom: 0px;
+.service-card-heading i,
+.service-card-icon {
+  color: var(--theme-color);
   font-size: 15px;
-  font-weight: 600;
-  color: var(--theme-color);
 }
 
-.card-rupee span {
-  font-size: 13px;
-  font-weight: 400;
-  color: #000;
+.service-card-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #57564a;
 }

@@ -1,118 +1,100 @@
 import React from "react";
 import CustomSection from "../shared/components/customSection/CustomSection";
+import contactSupportImg from "../shared/img/contact_support.jpg";
+import { contacts } from "../data/ContactService";
+import Icon from "../shared/components/icon/Icon";
+import "./ContactUs.css";
 
 const ContactUs = () => {
   return (
-    <>
-      <CustomSection heading="Contact US">
-        <div className="container my-5">
-          <div class="card text-center">
-            <div className="row">
-              <div className="col-lg-6 col-md-12 col-sm-12">
-                <div className="container">
-                  <img
-                    src="https://img.freepik.com/free-photo/portrait-woman-customer-service-worker_144627-37948.jpg"
-                    alt="contact-ivaas-outsourcing"
-                    width="100%"
-                  />
-                </div>
+    <CustomSection heading="Contact Us">
+      <div className="container my-4 pb-4">
+        <div className="contact-card-shell">
+          <div className="row g-0">
+            <div className="col-lg-6 col-md-12 contact-img-col">
+              <img
+                src={contactSupportImg}
+                alt="Ivaas Outsourcing visa consultation desk"
+                className="contact-hero-img"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div className="col-lg-6 col-md-12 contact-info-col">
+              <span className="contact-eyebrow">Get In Touch</span>
+              <h2 className="contact-title">Ivaas Outsourcing</h2>
+              <p className="contact-desc">
+                Trusted immigration and visa consultants offering PR, study,
+                tourist, dependent, and business visa guidance for Canada, Hong
+                Kong, USA, UK, Australia, and Schengen Europe.
+              </p>
+
+              <div className="contact-methods">
+                <a
+                  href={`tel:${contacts.cl_call}`}
+                  className="contact-method-item"
+                >
+                  <span className="contact-method-icon">
+                    <Icon name="phone-alt" size="18" />
+                  </span>
+                  <span>
+                    <span className="contact-method-label">Call Us</span>
+                    <span className="contact-method-value">
+                      +91-{contacts.cl_call}
+                    </span>
+                  </span>
+                </a>
+
+                <a
+                  href={`https://wa.me/${contacts.cl_whatsapp}?text=Hey!%20Ivaas%20Outsourcing,%20I%20am%20interested%20in%20your%20services`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-method-item"
+                >
+                  <span className="contact-method-icon">
+                    <Icon name="whatsapp" size="20" />
+                  </span>
+                  <span>
+                    <span className="contact-method-label">WhatsApp</span>
+                    <span className="contact-method-value">
+                      +91-{contacts.cl_whatsapp}
+                    </span>
+                  </span>
+                </a>
+
+                <a
+                  href={`mailto:${contacts.cl_email}`}
+                  className="contact-method-item"
+                >
+                  <span className="contact-method-icon">
+                    <Icon name="envelope" size="18" />
+                  </span>
+                  <span>
+                    <span className="contact-method-label">Email</span>
+                    <span className="contact-method-value">
+                      {contacts.cl_email}
+                    </span>
+                  </span>
+                </a>
               </div>
-              <div className="col-lg-6 col-md-12 col-sm-12">
-                <div class="card-body mt-5">
-                  <h5 class="card-title">Ivaas Outsourcing</h5>
-                  <p class="card-text">
-                    is the immigration consultants offering visa Service, study
-                    visa, investor visa, and immigration to Canada, Australia &
-                    Germany and other countries as well.
-                  </p>
-                  <dl className="row">
-                    <dt className="col-sm-2 text-center grad-theme-color my-auto p-3 rounded">
-                      <i className="fad fa-phone-plus text-light"></i>
-                    </dt>
-                    <dd className="col-sm-10">
-                      <li class="list-group text-start">
-                        <a href="tel:9769601410">+91-9769601410</a>
-                      </li>
-                      <li class="list-group text-start">
-                        <a href="tel:8076863156">+91-8076863156</a>
-                      </li>
-                    </dd>
-                  </dl>
-                  <dl className="row">
-                    <dt className="col-sm-2 text-center grad-theme-color my-auto p-3 rounded">
-                      <i className="fab fa-whatsapp text-light"></i>
-                    </dt>
-                    <dd className="col-sm-10">
-                      <li class="list-group text-start">
-                        <a
-                          href={`https://wa.me/${9769601410}?text=Hey! Ivaas Outsourcing, I am interested in your services`}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          +91-9769601410
-                        </a>
-                      </li>
-                      <li class="list-group text-start">
-                        <a
-                          href={`https://wa.me/${8076863156}?text=Hey! Ivaas Outsourcing, I am interested in your services`}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          +91-8076863156
-                        </a>
-                      </li>
-                    </dd>
-                  </dl>
-                  <dl class="row">
-                    <dt class="col-sm-2 text-center grad-theme-color my-auto p-3 rounded">
-                      <i class="fa fa-envelope text-light"></i>
-                    </dt>
-                    <dd class="col-sm-10 text-start my-auto">
-                      <a href="mailto:info@ivaasoutsourcing.com">
-                        info@ivaasoutsourcing.com
-                      </a>
-                    </dd>
-                  </dl>
-                  <dl class="row">
-                    <h5 class="card-title">Social Links</h5>
-                    <a
-                      href="/contact-us"
-                      target="_blank"
-                      rel="noreferrer"
-                      style={{ display: "contents" }}
-                    >
-                      <dt class="col-sm-3 text-center grad-theme-color my-auto mx-3 p-2 rounded">
-                        <i class="fab fa-facebook-f text-light"></i>
-                      </dt>
-                    </a>
-                    <a
-                      href="https://www.instagram.com/ivaas_outsourcing/"
-                      target="_blank"
-                      rel="noreferrer"
-                      style={{ display: "contents" }}
-                    >
-                      <dt class="col-sm-3 text-center grad-theme-color my-auto mx-3 p-2 rounded">
-                        <i class="fab fa-instagram text-light"></i>
-                      </dt>
-                    </a>
-                    <a
-                      href="/contact-us"
-                      target="_blank"
-                      rel="noreferrer"
-                      style={{ display: "contents" }}
-                    >
-                      <dt class="col-sm-3 text-center grad-theme-color my-auto  mx-3 p-2 rounded">
-                        <i class="fab fa-youtube text-light"></i>
-                      </dt>
-                    </a>
-                  </dl>
-                </div>
+
+              <div className="contact-social-row">
+                <span className="contact-social-label">Follow Us:</span>
+                <a
+                  href={contacts.cl_instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-social-btn"
+                  aria-label="Ivaas Outsourcing Instagram"
+                >
+                  <Icon name="instagram" size="18" />
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </CustomSection>
-    </>
+      </div>
+    </CustomSection>
   );
 };
 

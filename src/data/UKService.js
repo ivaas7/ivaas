@@ -1,8 +1,8 @@
 const united_kingdom_tourist = {
-  headingOne: "United Kingdom Tourist visa",
+  headingOne: "United Kingdom Tourist Visa",
   paraOne: [
-    "You can visit the UK as a Standard Visitor for tourism, business, study (courses up to 6 months) and other permitted activities.",
-    "You can usually stay in the UK for up to 6 months. You might be able to apply to stay for longer in certain circumstances, for example to get medical treatment.",
+    "You can visit the UK as a <strong>Standard Visitor</strong> for <strong>tourism</strong>, <strong>business</strong>, <strong>short-term study (up to 6 months)</strong>, and other permitted activities.",
+    "You can usually stay in the UK for <strong>up to 6 months</strong>. You may be eligible to stay longer in specific circumstances, such as receiving <strong>medical treatment</strong>.",
   ],
 };
 

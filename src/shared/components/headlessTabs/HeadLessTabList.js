@@ -1,6 +1,7 @@
 import React from "react";
 import { TabPanel } from "react-headless-tabs";
 import { Link } from "react-router-dom";
+import Icon from "../icon/Icon";
 
 const HeadLessTabList = ({ tabName, tabList, selectedTab }) => {
   return (
@@ -10,7 +11,7 @@ const HeadLessTabList = ({ tabName, tabList, selectedTab }) => {
           {tabList.map((t, i) => (
             <li key={"headlesstablist_" + i}>
               <Link to="/contact-us">
-                <i className="fal fa-badge-check" /> {t}
+                <Icon name="check-circle" /> {t}
               </Link>
             </li>
           ))}

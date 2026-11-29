@@ -1,72 +1,84 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { AtTheTop, Capitalization } from "../../utility/HelperMethod";
+import Icon from "../icon/Icon";
 import "./Cards.css";
 
 const Cards = ({
   data,
   boxes = 4,
-  icon = "fad fa-check",
+  icon = "fas fa-check",
   hasDetail = true,
 }) => {
   return (
-    <>
-      <div className="special-festival-banner">
-        <div className="container heading-style">
-          {/* <h2 className="text-center heading-bottom-line">Our Services</h2> */}
-          <div className="pt-3">
-            <div className="container my-2 mb-5">
-              <div className="row">
-                {data.map((card, i) => (
-                  <div
-                    key={"cards_" + i}
-                    className={`col-lg-${boxes} col-md-6 col-sm-12 px-3`}
+    <div className="special-festival-banner">
+      <div className="container heading-style">
+        <div className="row g-4">
+              {data.map((card, i) => (
+                <div
+                  key={"cards_" + i}
+                  className={`col-lg-${boxes} col-md-6 col-sm-12`}
+                >
+                  <Link
+                    to={card.link || "/contact-us"}
+                    className="card-link-wrapper"
+                    onClick={() => AtTheTop()}
                   >
-                    <Link to="/contact-us" onClick={() => AtTheTop()}>
-                      <div
-                        className={`${
-                          !hasDetail ? "img-detail-card" : "img-card"
-                        }`}
-                      >
-                        <>
-                          <picture>
-                            <source srcSet={`${card.src}`} type="image/png" />
-                            <img
-                              src={`${card.src}`}
-                              alt={card.alt}
-                              className="img-card-item special-festival"
-                              type="image/png"
-                            />
-                          </picture>
-                        </>
-                        {!hasDetail && (
-                          <h4 className="card-label">
-                            <span>{Capitalization(card.heading)} </span>
-                          </h4>
-                        )}
+                    {!hasDetail ? (
+                      <div className="visa-program-card">
+                        <div className="visa-flag-wrap">
+                          <img
+                            src={card.src}
+                            alt={card.alt}
+                            className="visa-flag-img"
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </div>
+                        <div className="visa-card-body">
+                          <div>
+                            <h4 className="visa-card-title">
+                              {Capitalization(card.heading)}
+                            </h4>
+                            {card.subtitle && (
+                              <p className="visa-card-subtitle">
+                                {card.subtitle}
+                              </p>
+                            )}
+                          </div>
+                          <span className="visa-card-cta" aria-hidden="true">
+                            Explore &rarr;
+                          </span>
+                        </div>
                       </div>
-
-                      {hasDetail && (
-                        <div className="card-detail-box">
-                          <p className="card-date">{/* {card.dates}s */}</p>
-                          <p className="card-heading">
-                            <i className={icon} /> &nbsp;
-                            {card.heading}
-                          </p>
-                          <p className="card-rupee">
-                            <span>{card.description}</span>
+                    ) : (
+                      <div className="service-card">
+                        <div className="service-img-wrap">
+                          <img
+                            src={card.src}
+                            alt={card.alt}
+                            className="service-card-img"
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </div>
+                        <div className="service-card-body">
+                          <h4 className="service-card-heading">
+                            <Icon name="check-circle" size="16" className="service-card-icon" />
+                            <span>{card.heading}</span>
+                          </h4>
+                          <p className="service-card-desc">
+                            {card.description}
                           </p>
                         </div>
-                      )}
-                    </Link>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
+                      </div>
+                    )}
+                  </Link>
+                </div>
+              ))}
         </div>
       </div>
-    </>
+    </div>
   );
 };
 

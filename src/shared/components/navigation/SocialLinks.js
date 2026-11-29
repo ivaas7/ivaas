@@ -1,5 +1,6 @@
 import React from "react";
 import { contacts } from "../../../data/ContactService";
+import Icon from "../icon/Icon";
 const SocialLinks = (props) => {
   return (
     <>
@@ -8,13 +9,13 @@ const SocialLinks = (props) => {
           <ul className="top-right-info">
             <li className="mr-1">
               <a href={`tel:${contacts.cl_call}`} className="text-muted">
-                <i className="fad fa-phone top-nav-icon"></i>&nbsp;
+                <Icon name="phone-alt" className="top-nav-icon" />&nbsp;
                 {contacts.cl_call}
               </a>
             </li>
             <li className="mobile-view">
               <a href={`mailto:${contacts.cl_email}`} className="text-muted">
-                <i className="fad fa-envelope top-nav-icon"></i>&nbsp;
+                <Icon name="envelope" className="top-nav-icon" />&nbsp;
                 {contacts.cl_email}
               </a>
             </li>
@@ -26,9 +27,9 @@ const SocialLinks = (props) => {
                   <a
                     href={contacts.cl_facebook}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
-                    <span className="fab fa-facebook-f" />
+                    <Icon name="facebook-f" />
                   </a>
                 </li>
               )}
@@ -37,9 +38,9 @@ const SocialLinks = (props) => {
                   <a
                     href={contacts.cl_twitter}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
-                    <span className="fab fa-twitter" />
+                    <Icon name="twitter" />
                   </a>
                 </li>
               )}
@@ -48,9 +49,9 @@ const SocialLinks = (props) => {
                   <a
                     href={contacts.cl_linkedin}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
-                    <span className="fab fa-linkedin-in" />
+                    <Icon name="linkedin-in" />
                   </a>
                 </li>
               )}
@@ -59,9 +60,9 @@ const SocialLinks = (props) => {
                   <a
                     href={contacts.cl_instagram}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
-                    <span className="fab fa-instagram" />
+                    <Icon name="instagram" />
                   </a>
                 </li>
               )}
@@ -70,9 +71,9 @@ const SocialLinks = (props) => {
                   <a
                     href={contacts.cl_youtube}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                   >
-                    <span className="fab fa-youtube" />
+                    <Icon name="youtube" />
                   </a>
                 </li>
               )}

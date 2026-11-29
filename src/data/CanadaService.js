@@ -1,25 +1,25 @@
 const canada_immigration = {
   headingOne: "The permanent resident (PR) card",
   paraOne: [
-    "Your PR card can be used to show that you have permanent resident status in Canada. If you travel outside Canada, you will need to show your card and your passport when you come back on a commercial vehicle, like an airplane, boat, train or bus.",
-    "PRs traveling outside Canada who do not have a valid PR card, or who are not carrying it, need to apply for a permanent resident travel document before returning to Canada by commercial vehicle.",
+    "Your <strong>PR card</strong> can be used to show that you have <strong>permanent resident status in Canada</strong>. If you travel outside Canada, you will need to show your <strong>card and passport</strong> when you return on a commercial vehicle, such as an airplane, boat, train, or bus.",
+    "PRs traveling outside Canada without a valid PR card need to apply for a <strong>permanent resident travel document (PRTD)</strong> before returning to Canada by commercial vehicle.",
   ],
   headingTwo: "What permanent residents can do?",
-  paraTwo: ["As a permanent resident, you have the right to:"],
+  paraTwo: ["As a <strong>permanent resident</strong>, you have the right to:"],
   listTwo: [
-    "get most social benefits that Canadian citizens receive, including health care coverage",
-    "live, work or study anywhere in Canada",
-    "apply for Canadian citizenship",
-    "protection under Canadian law and the Canadian Charter of Rights and Freedoms",
+    "Get most <strong>social benefits</strong> that Canadian citizens receive, including <strong>health care coverage</strong>",
+    "<strong>Live, work, or study</strong> anywhere in Canada",
+    "Apply for <strong>Canadian citizenship</strong>",
+    "Receive <strong>protection under Canadian law</strong> and the Canadian Charter of Rights and Freedoms",
   ],
   paraTwoSubPara: [
-    "You must pay taxes and respect all Canadian laws at the federal, provincial and municipal levels.",
+    "You must <strong>pay taxes</strong> and respect all Canadian laws at the <strong>federal, provincial, and municipal</strong> levels.",
   ],
   headingThree: "What permanent residents cannot do?",
-  paraThree: ["You are not allowed to:"],
+  paraThree: ["You are <strong>not allowed</strong> to:"],
   listThree: [
-    "vote or run for political office",
-    "hold some jobs that need a high-level security clearance",
+    "<strong>Vote or run</strong> for political office",
+    "Hold some jobs that require a <strong>high-level security clearance</strong>",
   ],
 };
 
@@ -27,33 +27,33 @@ const canada_tourist = {
   headingOne:
     "What’s the difference between a visitor visa and a visitor record?",
   paraOne: [
-    "A <b>visitor visa</b> (also known as a temporary resident visa) is an official document citizens from visa-required countries need to get to travel to and enter Canada as a visitor for up to 6 months.",
+    "A <strong>visitor visa</strong> (also known as a <strong>temporary resident visa</strong>) is an official document citizens from visa-required countries need to travel to and enter Canada as a visitor for <strong>up to 6 months</strong>.",
   ],
   listOne: [
-    "We stick the visitor visa in your passport. It shows that you meet the requirements to enter Canada.",
-    "Includes the date by which you must <b>arrive</b> in Canada. The date is <b>not</b> an expiry date for your stay in Canada.",
-    "If you apply for a study or work permit <b>for the first time</b>, you’ll automatically get a visitor visa when we approve your application.",
+    "We place the <strong>visitor visa in your passport</strong>, showing that you meet the requirements to enter Canada.",
+    "Includes the date by which you must <strong>arrive in Canada</strong>. That date is <strong>not</strong> an expiry date for your stay in Canada.",
+    "If you apply for a study or work permit <strong>for the first time</strong>, you’ll automatically receive a visitor visa when your application is approved.",
   ],
   paraOneSubParaOne: [
-    "A visitor record is a document that a border services officer may issue to you to extend or restrict your stay in Canada. If you want to stay in Canada for more than 6 months, you have to tell the border services officer.",
-    "You may also get a visitor record after we approve your application to extend your stay or restore your status. A visitor record is issued either by the Canada Border Services Agency or Immigration, Refugees and Citizenship Canada.",
+    "A <strong>visitor record</strong> is a document that a border services officer may issue to <strong>extend or restrict your stay</strong> in Canada. If you want to stay in Canada for <strong>more than 6 months</strong>, you must inform the border services officer.",
+    "You may also receive a visitor record after approval to <strong>extend your stay</strong> or <strong>restore your status</strong>, issued by the <strong>Canada Border Services Agency (CBSA)</strong> or <strong>IRCC</strong>.",
   ],
   subHeadingOne: ["You need to apply for a visitor record when"],
   listTwo: [
-    "you first arrive at the port of entry and you know you want to stay longer than 6 months. Or",
-    "you’re in Canada and decide you want to stay longer",
-    "You must apply at least 30 days before your authorized stay in Canada expires.",
-    "It’s an independent document (not placed in your passport).",
-    "It includes an expiry date for your stay in Canada. (That’s the date by which you must leave Canada.)",
+    "You first arrive at the port of entry and know you want to stay <strong>longer than 6 months</strong>, or",
+    "You’re already in Canada and decide to <strong>stay longer</strong>.",
+    "You must apply <strong>at least 30 days before</strong> your authorized stay in Canada expires.",
+    "It is an <strong>independent document</strong> (not placed in your passport).",
+    "It includes an <strong>expiry date</strong> for your stay in Canada (the date by which you must leave Canada).",
   ],
 };
 
 const canada_study = {
   headingOne: "What is a super visa?",
   paraOne: [
-    "A super visa lets you visit your children or grandchildren for 5 years at a time. It’s a visa that provides multiple entries for a period up to 10 years.",
-    "There are specific requirements for a super visa, including the need for health insurance. You must meet all the criteria to be eligible.",
-    "If you want to stay for 6 months or less, apply for a visitor visa.",
+    "A <strong>super visa</strong> lets you visit your children or grandchildren for <strong>5 years at a time</strong>. It provides <strong>multiple entries</strong> for a period of <strong>up to 10 years</strong>.",
+    "There are specific eligibility requirements for a super visa, including <strong>mandatory health insurance</strong>. You must meet all criteria to qualify.",
+    "If you want to stay for <strong>6 months or less</strong>, apply for a standard <strong>visitor visa</strong>.",
   ],
 };
 

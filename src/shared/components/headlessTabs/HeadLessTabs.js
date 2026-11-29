@@ -3,6 +3,11 @@ import { useTabs } from "react-headless-tabs";
 import "./HeadlessTabs.css";
 import HeadLessTabList from "./HeadLessTabList";
 import HeadlessTabCards from "./HeadlessTabCards";
+import canadaFlag from "../../img/flags/canada.svg";
+import usaFlag from "../../img/flags/usa.svg";
+import ukFlag from "../../img/flags/uk.svg";
+import australiaFlag from "../../img/flags/australia.svg";
+import europeFlag from "../../img/flags/europe.svg";
 
 const HeadLessTabs = () => {
   const [selectedTab, setSelectedTab] = useTabs([
@@ -15,27 +20,27 @@ const HeadLessTabs = () => {
   const tabs = [
     {
       title: "Canada",
-      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/255px-Flag_of_Canada_%28Pantone%29.svg.png",
+      src: canadaFlag,
       tabName: "canada",
     },
     {
       title: "USA",
-      src: "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/2560px-Flag_of_the_United_States.svg.png",
+      src: usaFlag,
       tabName: "usa",
     },
     {
       title: "United Kingdom",
-      src: "https://cdn.pixabay.com/photo/2012/04/10/16/14/union-jack-26119_640.png",
+      src: ukFlag,
       tabName: "uk",
     },
     {
       title: "Australia",
-      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/1200px-Flag_of_Australia_%28converted%29.svg.png",
+      src: australiaFlag,
       tabName: "australia",
     },
     {
       title: "Schengen",
-      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/1280px-Flag_of_Europe.svg.png",
+      src: europeFlag,
       tabName: "schengen",
     },
   ];

@@ -1,27 +1,32 @@
+import client1 from "../shared/img/testimonials/client_1.jpg";
+import client2 from "../shared/img/testimonials/client_2.jpg";
+import client3 from "../shared/img/testimonials/client_3.jpg";
+import client4 from "../shared/img/testimonials/client_4.jpg";
+
 const testimonials = [
   {
-    img: "https://picsum.photos/id/1/200",
-    name: "Bhavya Walecha",
+    img: client1,
+    name: "Rohan Mehta",
     visa: "United Kingdom, Visa",
     para: "This is your one-stop destination for all your trip needs. They can handle any group size with utmost perfection. Had the best time.",
   },
   {
-    img: "https://picsum.photos/id/2/200",
+    img: client2,
     name: "Abhishree Pandey",
     visa: "USA, Visa",
-    para: "It's completely awesome😊👏<br/> Ivaas Outsourcing is not only innovative but provides you with every good facility with limited requirements... Keep it up.. 💫",
+    para: "Ivaas Outsourcing is not only innovative but provides you with every facility with minimal requirements. Truly seamless support from start to finish.",
   },
   {
-    img: "https://picsum.photos/id/3/200",
+    img: client3,
     name: "Nityansh Bhardwaj",
     visa: "Canada, Visa",
-    para: "I've had many trips before but the amount of fun I had on this one, was truly priceless. Go for this organization without a doubt. They won't disappoint!",
+    para: "I've had many trips before, but the guidance and support I received on this one was truly priceless. Go for this organization without a doubt.",
   },
   {
-    img: "https://picsum.photos/id/4/200",
+    img: client4,
     name: "Neha Singh",
     visa: "Canada, Visa",
-    para: "The trip was so smooth, I thoroughly enjoyed it. Thank you Ivaas Outsourcing!",
+    para: "The entire visa process was so smooth, and I thoroughly enjoyed my trip. Thank you, Ivaas Outsourcing!",
   },
 ];
 

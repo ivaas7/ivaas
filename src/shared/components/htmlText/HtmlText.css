@@ -1,39 +1,63 @@
 .hts {
-  color: var(--theme-color);
-  font-style: italic;
+  color: #5b5a25;
+  font-weight: 600;
+  font-style: normal;
 }
+
 .html-text-box {
-  margin-bottom: 40px;
+  background: #ffffff;
+  border: 1px solid #e7e5da;
+  border-left: 4px solid var(--theme-color);
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(34, 34, 24, 0.05);
 }
 
 .html-text-heading {
   font-weight: 700;
   font-size: 22px;
-  margin: 0;
-  margin-bottom: 11px;
-  font-family: math;
+  color: #2f2e24;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #efeee6;
+  line-height: 1.3;
 }
+
 .html-text-sub-heading {
   font-weight: 600;
-  font-size: 20px;
-  margin: 0;
-  margin-bottom: 11px;
-  margin-top: 21px;
-  font-family: math;
+  font-size: 18px;
+  color: #5b5a25;
+  margin: 22px 0 10px;
+  line-height: 1.35;
 }
 
 .html-text-paragraph {
   font-size: 15px;
-  line-height: 23px;
+  line-height: 1.75;
+  color: #4d4643;
   margin-bottom: 1rem;
+}
+
+.html-text-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.html-text-unorder-list {
+  margin: 12px 0 16px;
+  padding: 0;
+  list-style: none;
 }
 
 .html-text-unorder-list li {
   margin-bottom: 10px;
   position: relative;
-  padding-left: 27px;
-  font-weight: 400;
+  padding-left: 28px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #4d4643;
 }
+
 .html-text-unorder-list li::before {
   content: "";
   width: 6px;
@@ -42,23 +66,40 @@
   border-bottom: 2px solid var(--theme-color);
   transform: rotate(45deg);
   position: absolute;
-  left: 5px;
-  top: 3px;
+  left: 6px;
+  top: 6px;
 }
 
 .html-text-order-list {
-  margin-bottom: 10px;
-  position: relative;
-  padding-left: 15px !important;
-  font-weight: 400;
+  margin: 12px 0 16px;
+  padding-left: 20px !important;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #4d4643;
 }
+
 .html-text-order-list li {
-  list-style: lower;
-  margin-top: -5px;
+  list-style: decimal;
   margin-bottom: 10px;
-  padding-left: 10px !important;
+  padding-left: 6px !important;
 }
+
 .html-text-order-list li::marker {
   font-weight: 700;
   color: var(--theme-color);
+}
+
+@media (max-width: 768px) {
+  .html-text-box {
+    padding: 20px 18px;
+    margin-bottom: 18px;
+  }
+
+  .html-text-heading {
+    font-size: 19px;
+  }
+
+  .html-text-sub-heading {
+    font-size: 16.5px;
+  }
 }

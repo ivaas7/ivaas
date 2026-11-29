@@ -1,4 +1,5 @@
 import React from "react";
+import { sanitizeHtml } from "../../utility/sanitizeHtml";
 import "./HtmlText.css";
 
 const ParaHtml = ({ paras }) => {
@@ -8,7 +9,7 @@ const ParaHtml = ({ paras }) => {
         <p
           key={"paraHtml_" + i}
           className="html-text-paragraph"
-          dangerouslySetInnerHTML={{ __html: para }}
+          dangerouslySetInnerHTML={{ __html: sanitizeHtml(para) }}
         />
       ))}
     </>

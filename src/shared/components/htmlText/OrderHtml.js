@@ -1,4 +1,5 @@
 import React from "react";
+import { sanitizeHtml } from "../../utility/sanitizeHtml";
 import "./HtmlText.css";
 
 const OrderHtml = ({ isOrder, orderList }) => {
@@ -8,7 +9,7 @@ const OrderHtml = ({ isOrder, orderList }) => {
         {orderList.map((u, i) => (
           <li
             key={"unorder_list_" + i}
-            dangerouslySetInnerHTML={{ __html: u }}
+            dangerouslySetInnerHTML={{ __html: sanitizeHtml(u) }}
           ></li>
         ))}
       </ul>

@@ -1,6 +1,7 @@
 import React from "react";
 import { Carousel } from "react-responsive-carousel";
 import { Capitalization } from "../../utility/HelperMethod";
+import { sanitizeHtml } from "../../utility/sanitizeHtml";
 import "react-responsive-carousel/lib/styles/carousel.min.css";
 import "./Testimonial.css";
 const Testimonial = ({ data }) => {
@@ -16,17 +17,22 @@ const Testimonial = ({ data }) => {
     >
       {data.map((review, i) => (
         <div key={"testimonial_" + i} className="container">
-          <img
-            class="testimonial-images"
-            src={review.img}
-            alt="IvaasOutsourcing_Testrimonials"
-          />
-          <div className="myCarousel">
-            <h3>{Capitalization(review.name)}</h3>
-            &#40;&nbsp;
-            <span dangerouslySetInnerHTML={{ __html: review.visa }} />
-            &nbsp;&#41;
-            <p dangerouslySetInnerHTML={{ __html: review.para }} />
+          <div className="testimonial-card">
+            <img
+              className="testimonial-images"
+              src={review.img}
+              alt={review.name}
+              loading="lazy"
+              decoding="async"
+            />
+            <div className="myCarousel">
+              <h3>{Capitalization(review.name)}</h3>
+              <span
+                className="testimonial-visa-tag"
+                dangerouslySetInnerHTML={{ __html: sanitizeHtml(review.visa) }}
+              />
+              <p dangerouslySetInnerHTML={{ __html: sanitizeHtml(review.para) }} />
+            </div>
           </div>
         </div>
       ))}

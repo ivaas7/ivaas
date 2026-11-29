@@ -1,22 +1,19 @@
-@import url(https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900);
-@import url(https://fonts.googleapis.com/css?family=Dosis:200,300,400,500,600,700,800);
-@import url(https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css);
 :root {
-  --theme-color: #ef5130;
-  --border-line: #ef6c3e;
+  --theme-color: #949141;
+  --border-line: #7a7833;
   --grad-theme-color: linear-gradient(
     to right,
-    #f6cea5 0%,
-    #ef5130 51%,
-    #ea484a 100%
+    #c7c47a 0%,
+    #949141 51%,
+    #5b5a25 100%
   );
   --grad-border-line: linear-gradient(
     to right,
-    #ea484a 0%,
-    #ef5130 20%,
-    #f6cea5 50%,
-    #ef5130 80%,
-    #ea484a 100%
+    #5b5a25 0%,
+    #949141 20%,
+    #c7c47a 50%,
+    #949141 80%,
+    #5b5a25 100%
   );
 }
 *,
@@ -37,13 +34,58 @@ body {
   scroll-behavior: smooth;
 }
 
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: var(--border-line);
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible),
+input:focus:not(:focus-visible),
+select:focus:not(:focus-visible),
+textarea:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--theme-color);
+  outline-offset: 2px;
+}
+
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
 }
 .heading-bottom-line {
   position: relative;
-  padding-bottom: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 36px;
+}
+
+.common-section {
+  padding: 56px 0;
+}
+
+.common-section:nth-of-type(even) {
+  background-color: #fafaf6;
+}
+
+@media (max-width: 768px) {
+  .common-section {
+    padding: 36px 0;
+  }
+
+  .heading-bottom-line {
+    margin-bottom: 24px;
+  }
 }
 .heading-bottom-line::before {
   content: "";
@@ -167,7 +209,7 @@ form input {
 }
 
 .banner-button a :hover {
-  background: #ff3838;
+  background: var(--theme-color);
   color: #fff;
 }
 .logo-name {

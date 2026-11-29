@@ -1,5 +1,6 @@
 import React from "react";
 import { contacts } from "../../../data/ContactService";
+import Icon from "../icon/Icon";
 const FooterLinks = (props) => {
   const important_links = [
     {
@@ -53,7 +54,7 @@ const FooterLinks = (props) => {
           {important_links.map((imp, i) => (
             <li key={"important_link_" + i}>
               <a href={imp.link}>
-                <i className="fad fa-angle-right" aria-hidden="true"></i>
+                <Icon name="angle-right" className="me-2" />
                 {imp.title}
               </a>
             </li>
@@ -110,36 +111,28 @@ const FooterLinks = (props) => {
           {contacts.cl_facebook !== "/" && (
             <li>
               <a href={contacts.cl_facebook}>
-                <i className="fab fa-facebook" aria-hidden="true"></i> Facebook
-              </a>
-            </li>
-          )}
-          {contacts.cl_twitter !== "/" && (
-            <li>
-              <a href={contacts.cl_twitter}>
-                <i className="fab fa-twitter" aria-hidden="true"></i> Twitter
+                <Icon name="facebook-f" className="me-1" /> Facebook
               </a>
             </li>
           )}
           {contacts.cl_youtube !== "/" && (
             <li>
               <a href={contacts.cl_youtube}>
-                <i className="fab fa-youtube" aria-hidden="true"></i> YouTube
+                <Icon name="youtube" className="me-1" /> YouTube
               </a>
             </li>
           )}
           {contacts.cl_linkedin !== "/" && (
             <li>
               <a href={contacts.cl_linkedin}>
-                <i className="fab fa-linkedin" aria-hidden="true"></i> Linkedin
+                <Icon name="linkedin-in" className="me-1" /> Linkedin
               </a>
             </li>
           )}
           {contacts.cl_instagram !== "/" && (
             <li>
               <a href={contacts.cl_instagram}>
-                <i className="fab fa-instagram" aria-hidden="true"></i>{" "}
-                Instagram
+                <Icon name="instagram" className="me-1" /> Instagram
               </a>
             </li>
           )}
@@ -170,14 +163,14 @@ const FooterLinks = (props) => {
           <ul className="top-right-info">
             <li className="pb-2">
               <a href="https://goo.gl/maps/s9aD7wwk1VM2" className="text-white">
-                <i className="fad fa-map-marked-alt top-nav-icon" />
+                <Icon name="map-marked-alt" className="top-nav-icon" />
                 &nbsp;Delhi, India
               </a>
             </li>
             <br />
             <li className="pb-2">
               <a href="/" className="text-white">
-                <i className="fad fa-map-marked-alt top-nav-icon" />
+                <Icon name="map-marked-alt" className="top-nav-icon" />
                 &nbsp;Toronto, Canada
               </a>
             </li>
@@ -187,15 +180,8 @@ const FooterLinks = (props) => {
           <h5>Phone:</h5>
           <ul className="top-right-info">
             <li className="my-1 pb-2">
-              <a href={`tell:${contacts.cl_call_alt}`} className="text-white">
-                <i className="fad fa-phone-plus top-nav-icon"></i>
-                &nbsp;{contacts.cl_call_alt}&nbsp;
-              </a>
-            </li>
-            {", "}
-            <li className="my-1 pb-2">
-              <a href={`tell:${contacts.cl_call}`} className="text-white">
-                <i className="fad fa-phone-plus top-nav-icon"></i>
+              <a href={`tel:${contacts.cl_call}`} className="text-white">
+                <Icon name="phone-alt" className="top-nav-icon" />
                 &nbsp;{contacts.cl_call}&nbsp;
               </a>
             </li>
@@ -204,23 +190,11 @@ const FooterLinks = (props) => {
               <a
                 href={`https://wa.me/${contacts.cl_whatsapp}?text=Hey! Ivaas Outsourcing, I am interested in your trips`}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="text-white"
               >
-                <i className="fab fa-whatsapp top-nav-icon"></i>
+                <Icon name="whatsapp" className="top-nav-icon" />
                 &nbsp;{contacts.cl_whatsapp}
-              </a>
-            </li>
-            {", "}
-            <li className="pb-2">
-              <a
-                href={`https://wa.me/${contacts.cl_whatsapp_alt}?text=Hey! Ivaas Outsourcing, I am interested in your services`}
-                target="_blank"
-                rel="noreferrer"
-                className="text-white"
-              >
-                <i className="fab fa-whatsapp top-nav-icon"></i>
-                &nbsp;{contacts.cl_whatsapp_alt}
               </a>
             </li>
           </ul>
@@ -230,7 +204,7 @@ const FooterLinks = (props) => {
           <ul className="top-right-info">
             <li className="pb-2">
               <a href={`mailto:${contacts.cl_email}`} className="text-white">
-                <i className="fad fa-envelope top-nav-icon"></i>
+                <Icon name="envelope" className="top-nav-icon" />
                 &nbsp;{contacts.cl_email}
               </a>
             </li>

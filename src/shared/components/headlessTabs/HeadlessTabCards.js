@@ -5,7 +5,7 @@ const HeadlessTabCards = ({ tabName, tabList, selectedTab }) => {
   return (
     <>
       <TabPanel hidden={selectedTab !== tabName}>
-        <Cards data={[]} boxes={3} icon={"fal fa-badge-check"} />
+        <Cards data={[]} boxes={3} icon={"fas fa-check-circle"} />
       </TabPanel>
     </>
   );

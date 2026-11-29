@@ -1,36 +1,100 @@
 .sticky-side-bar {
   position: fixed;
-  bottom: 0;
-  right: 15px;
-  z-index: 100;
-  border-radius: 5px 5px 0px 0px;
-  box-shadow: 5px 6px 7px #666;
+  bottom: 24px;
+  right: 24px;
+  z-index: 95;
 }
 
-.sticky-side-bar a {
-  position: fixed;
-  top: 30%;
-  right: -60px;
-  z-index: 100;
-  color: #fff;
-  background: #25d366;
-  padding: 10px 15px;
-  font-weight: bold;
-  text-transform: uppercase;
-  border-radius: 25px 0 0 25px;
-  box-shadow: 0px 9px 11px rgb(0 0 0 / 50%);
-  text-shadow: 1px 1px #39841f;
-  font-size: 18px;
-}
-
-.sticky-side-bar a:hover {
-  background-color: #1e9c4c;
-  color: #fff;
-  right: 0px;
-}
-
-.sticky-side-bar .whatsapp i {
-  font-size: 30px;
+.sticky-side-bar a.whatsapp {
   position: relative;
-  top: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #25d366 0%, #18a84f 100%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28),
+    0 0 0 0 rgba(37, 211, 102, 0.55);
+  animation: whatsapp-pulse 2.4s ease-out infinite;
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sticky-side-bar a.whatsapp:hover {
+  filter: brightness(1.06);
+  color: #ffffff;
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34),
+    0 0 0 6px rgba(37, 211, 102, 0.25);
+}
+
+.sticky-side-bar .whatsapp-icon {
+  animation: whatsapp-wiggle 3.2s ease-in-out infinite;
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28),
+      0 0 0 0 rgba(37, 211, 102, 0.6);
+  }
+  70% {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28),
+      0 0 0 14px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28),
+      0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+@keyframes whatsapp-wiggle {
+  0%,
+  75%,
+  100% {
+    transform: rotate(0deg);
+  }
+  80% {
+    transform: rotate(-12deg);
+  }
+  85% {
+    transform: rotate(12deg);
+  }
+  90% {
+    transform: rotate(-8deg);
+  }
+  95% {
+    transform: rotate(8deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .sticky-side-bar {
+    bottom: 18px;
+    right: 16px;
+  }
+
+  .sticky-side-bar a.whatsapp {
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .sticky-side-bar .whatsapp-label {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sticky-side-bar a.whatsapp,
+  .sticky-side-bar .whatsapp-icon {
+    animation: none;
+  }
 }

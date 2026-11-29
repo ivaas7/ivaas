@@ -1,21 +1,11 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import Typed from "typed.js";
-// import { Carousel } from "react-responsive-carousel";
 import banner from "../../img/close-up-hands-holding-tickets.jpg";
-// import banner2 from "../../img/full-shot-family-wearing-face-masks.jpg";
-// import banner3 from "../../img/visa-application-composition-with-different-flags.jpg";
-import "react-responsive-carousel/lib/styles/carousel.min.css";
+import { AtTheTop } from "../../utility/HelperMethod";
 import "./Banner.css";
 
 const Banner = () => {
-  let bgcStyle = {
-    backgroundImage: `linear-gradient( to top, rgba(0, 0, 0, 0.7) 15%, rgba(0, 0, 0, 0.1) 30%), url('${banner}')`,
-    zIndex: 1,
-    width: "100%",
-    height: "auto",
-    backgroundPosition: "center",
-    backgroundSize: "cover",
-  };
   const el = React.useRef(null);
 
   React.useEffect(() => {
@@ -30,53 +20,39 @@ const Banner = () => {
     });
 
     return () => {
-      // Destroy Typed instance during cleanup to stop animation
       typed.destroy();
     };
   }, []);
 
   return (
-    <>
-      <header id="home" style={bgcStyle} className="main-content">
-        <div className="innerBannerImg">
-          <h2>
-            Ivaas Outsourcing <br />
-            <span id="ivaas-banner-title" ref={el} />
-          </h2>
+    <header id="home" className="main-content hero-banner">
+      <img
+        src={banner}
+        alt="Travel passports and boarding passes"
+        className="hero-bg-img"
+        fetchPriority="high"
+        decoding="async"
+      />
+      <div className="hero-scrim" aria-hidden="true" />
+      <div className="hero-banner-inner">
+        <span className="hero-eyebrow">
+          Trusted Immigration &amp; Visa Consultants
+        </span>
+        <h1 className="hero-title">Ivaas Outsourcing</h1>
+        <p className="hero-subtitle">
+          <span id="ivaas-banner-title" ref={el} />
+        </p>
+        <div className="hero-actions">
+          <Link
+            to="/contact-us"
+            className="hero-cta-btn"
+            onClick={() => AtTheTop()}
+          >
+            Book Free Consultation &rarr;
+          </Link>
         </div>
-      </header>
-      {/* <Carousel
-        showArrows={true}
-        infiniteLoop={true}
-        showThumbs={false}
-        showStatus={false}
-        autoPlay={true}
-        interval={6100}
-        className="banner-carousel"
-      >
-        <div className="banner-outer-box">
-          <img
-            className="banner-box-image"
-            src={banner}
-            alt="ivaas-outsourcing-banner-1"
-          />
-        </div>
-        <div className="banner-outer-box">
-          <img
-            className="banner-box-image"
-            src={banner2}
-            alt="ivaas-outsourcing-banner-2"
-          />
-        </div>
-        <div className="banner-outer-box">
-          <img
-            className="banner-box-image"
-            src={banner3}
-            alt="ivaas-outsourcing-banner-2"
-          />
-        </div>
-      </Carousel> */}
-    </>
+      </div>
+    </header>
   );
 };
 

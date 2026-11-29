@@ -1,5 +1,7 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import FooterLinks from "./FooterLinks";
+import { AtTheTop } from "../../utility/HelperMethod";
 import "./Footer.css";
 const Footer = () => {
   return (
@@ -28,17 +30,18 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <div className=" kilimanjaro_bottom_header_one section_padding_50 text-center">
+        <div className="kilimanjaro_bottom_header_one section_padding_50">
           <div className="container">
-            <div className="row">
-              <div className="col-12">
-                <p>
-                  © 2021 Ivaas Outsourcing. All rights reserved | Design
-                  by&nbsp;
-                  <a href="https://ivaasoutsourcing.com">
-                    Ivaas Outsourcing<i className="fa fa-love"></i>
-                  </a>
-                </p>
+            <div className="footer-bottom-bar">
+              <p className="mb-0">
+                © {new Date().getFullYear()} Ivaas Outsourcing. All rights
+                reserved | Design by&nbsp;
+                <a href="https://ivaasoutsourcing.com">Ivaas Outsourcing</a>
+              </p>
+              <div className="footer-bottom-links">
+                <Link to="/privacy-policy" onClick={() => AtTheTop()}>
+                  Privacy Policy
+                </Link>
               </div>
             </div>
           </div>

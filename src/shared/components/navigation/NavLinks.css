@@ -1,38 +1,142 @@
-/* rotating animation  */
-
-header {
+header.header {
   z-index: 100;
   width: 100%;
   min-width: 4em;
   top: 0px;
-  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-  /* border-bottoms-left-radius: 15px;
-    border-bottom-right-radius: 15px; */
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 4px 16px;
 }
 
-.sub-dropdown-menu {
-  padding: 0 !important;
-  border-radius: 5px;
+header.header nav {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  gap: 12px;
 }
 
-.sub-dropdown-menu li a {
-  background-color: transparent !important;
-  color: #4d4643 !important;
-  width: 250px;
-  text-transform: uppercase;
-  border: transparent !important;
+header.header nav::after {
+  display: none;
 }
 
-.sub-dropdown-menu li a:hover {
-  color: var(--theme-color) !important;
+header.header #logo {
+  flex-shrink: 0;
 }
-.menu li.active a {
-  width: 250px;
-  padding: 5px 10px;
+
+header.header #logo h1 {
+  margin: 0;
+  line-height: 1;
+}
+
+header.header #logo a {
+  float: none;
+  margin-left: 0;
+}
+
+header.header nav > ul.menu {
+  float: none;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+}
+
+header.header nav > ul.menu > li {
+  flex-shrink: 0;
+  position: relative;
+}
+
+header.header nav > ul.menu > li.dropdown {
+  height: auto;
+  display: flex;
+  align-items: center;
+}
+
+header.header nav > ul.menu > li > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  padding: 8px 10px;
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  transition: color 0.15s ease;
+}
+
+header.header nav a:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+
+header.header nav a:focus-visible {
+  outline: 2px solid var(--theme-color);
+  outline-offset: 2px;
+  border-radius: 15px;
+}
+
+.nav-chevron {
+  display: inline-block;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+header.header li.dropdown:hover .nav-chevron {
+  transform: rotate(180deg);
+}
+
+header.header .menu li.active > a {
+  width: auto;
+  padding: 6px 12px;
   color: var(--border-line);
   font-weight: 500;
   border: 2px solid var(--border-line);
   border-radius: 15px !important;
+}
+
+header.header nav ul.sub-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  padding: 6px 0 !important;
+  margin: 0;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  z-index: 200;
+}
+
+header.header nav ul li.dropdown:hover > ul.sub-dropdown-menu {
+  display: block;
+}
+
+header.header .sub-dropdown-menu li {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+header.header .sub-dropdown-menu li a {
+  display: block;
+  width: 100%;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  text-transform: capitalize;
+  color: #4d4643 !important;
+  background-color: transparent !important;
+  border: none !important;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+header.header .sub-dropdown-menu li a:hover {
+  background-color: rgba(148, 145, 65, 0.12) !important;
+  color: #5b5a25 !important;
 }
 
 .grad-theme-color {
@@ -40,11 +144,11 @@ header {
 }
 
 .highlight-box {
-  /* background-color: var(--theme-color); */
   background-image: var(--grad-theme-color);
-  padding: 10px 20px !important;
-  border-radius: 5px !important;
-  color: #fff;
+  padding: 9px 18px !important;
+  border-radius: 6px !important;
+  color: #fff !important;
+  border: none !important;
 }
 
 .highlight-box:hover,
@@ -55,25 +159,142 @@ header {
   color: #fff !important;
 }
 
-/* #loading {
-  animation: rotation 2s infinite linear;
-  -webkit-animation: rotation 2s infinite linear;
+.navbar-brand-wrap {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 0;
+  margin-right: 0;
+  text-decoration: none;
 }
 
-@keyframes rotation {
-  from {
-    -webkit-transform: rotateY(0deg);
+.navbar-logo-img {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.navbar-wordmark-img {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 1199px) and (min-width: 992px) {
+  header.header nav > ul.menu > li > a {
+    padding: 6px 7px;
+    font-size: 13px;
+    letter-spacing: 0.2px;
   }
-  to {
-    -webkit-transform: rotateY(-359deg);
+
+  .navbar-logo-img {
+    height: 46px;
+  }
+
+  .navbar-wordmark-img {
+    height: 40px;
   }
 }
 
-@-webkit-keyframes rotation {
-  from {
-    -webkit-transform: rotateY(0deg);
+@media all and (max-width: 991px) {
+  header.header nav {
+    flex-wrap: wrap;
+    padding: 8px 12px;
   }
-  to {
-    -webkit-transform: rotateY(-359deg);
+
+  header.header #logo {
+    width: auto;
+    text-align: left;
+    float: none;
   }
-} */
+
+  header.header .toggle + a {
+    display: none;
+  }
+
+  header.header .toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    float: none;
+    margin-right: 0;
+    margin-bottom: 0;
+    font-size: 26px;
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  header.header nav > ul.menu {
+    display: none;
+    width: 100%;
+    padding: 12px 0;
+    text-align: center;
+    background: #fff;
+  }
+
+  header.header [id^="drop"]:checked + ul.menu {
+    display: block;
+  }
+
+  header.header nav > ul.menu > li {
+    display: block;
+    width: 100%;
+    padding: 4px 0;
+  }
+
+  header.header nav > ul.menu > li.dropdown {
+    display: block;
+  }
+
+  header.header nav > ul.menu > li > a {
+    display: inline-flex;
+  }
+
+  header.header .menu .toggle {
+    float: none;
+    text-align: center;
+    margin: auto;
+    width: 80%;
+    padding: 8px;
+    font-weight: 500;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+  }
+
+  header.header nav ul.sub-dropdown-menu,
+  header.header nav ul li.dropdown:hover > ul.sub-dropdown-menu {
+    display: none;
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    border: 1px solid #eee;
+    margin-top: 4px;
+    text-align: center;
+  }
+
+  header.header [id^="drop"]:checked + ul.sub-dropdown-menu {
+    display: block;
+  }
+
+  header.header .menu li.active > a {
+    width: auto;
+    display: inline-flex;
+  }
+}
+
+@media all and (max-width: 480px) {
+  .navbar-brand-wrap {
+    gap: 6px;
+  }
+
+  .navbar-logo-img {
+    height: 40px;
+  }
+
+  .navbar-wordmark-img {
+    height: 34px;
+  }
+}
