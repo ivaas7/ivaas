@@ -1,70 +1,74 @@
-# Getting Started with Create React App
+<div align="center">
+  <img src="src/shared/img/ivaas_outsourcing_emblem.png" alt="Ivaas Outsourcing Emblem" width="96" />
+  <h1>Ivaas Outsourcing</h1>
+  <p><strong>Empowering Journeys, Simplifying Visas.</strong></p>
+  <p>
+    Your trusted partner for global immigration, permanent residency, study abroad, tourist, dependent, and business visa guidance.
+  </p>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+  <p>
+    <a href="https://wa.me/9769601410"><img src="https://img.shields.io/badge/WhatsApp-%2B91--9769601410-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+    <a href="tel:9769601410"><img src="https://img.shields.io/badge/Call%20Us-%2B91--9769601410-949141?style=for-the-badge" alt="Call Us" /></a>
+    <a href="mailto:info@ivaasoutsourcing.com"><img src="https://img.shields.io/badge/Email-info%40ivaasoutsourcing.com-5B5A25?style=for-the-badge" alt="Email" /></a>
+    <a href="https://www.instagram.com/ivaas_outsourcing/"><img src="https://img.shields.io/badge/Instagram-%40ivaas__outsourcing-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  </p>
+</div>
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Who We Are
 
-### `npm start`
+**Ivaas Outsourcing** is an international immigration and visa consultancy with offices in **Delhi, India** and **Toronto, Canada**. We guide individuals, students, families, and business travellers through every stage of their visa journey—from eligibility assessment and documentation to application filing.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Our Services
 
-### `npm test`
+- **Immigration Services** — End-to-end Permanent Residency (PR) guidance, points-based assessments, and settlement support.
+- **Study Abroad** — Prompt university admissions and student visa assistance at affordable charges.
+- **Tourist &amp; Visitor Visas** — Simplified travel visa preparation for leisure, family visits, and short-term stays.
+- **Dependent Visas** — Dedicated spouse and family sponsorship consultation.
+- **Business &amp; Investor Visas** — Practical guidance for corporate travel, business meetings, and investor immigration.
+- **Documentation, Stamping &amp; Translation** — Centralized document organization, verification, translation, and stamping support.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Countries &amp; Visa Programs We Cover
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Destination | Visa Programs Available |
+| :--- | :--- |
+| **Canada** | Permanent Residency (PR Card &amp; Travel Document), Study Visa, Super Visa, Visitor &amp; Work Permits |
+| **Hong Kong** | Quality Migrant Admission Scheme (QMAS) &amp; Skilled Professional Pathways |
+| **United States** | B-1 Business Travel &amp; B-2 Tourism / Medical Visitor Visas |
+| **United Kingdom** | Standard Visitor Visa (Tourism, Business &amp; Short-Term Study up to 6 Months) |
+| **Schengen (Europe)** | Schengen Tourist Visa across 26 European Member Countries |
+| **Australia** | Skilled Migration &amp; Visitor Visa Consultation |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Why Choose Ivaas Outsourcing
 
-### `npm run eject`
+- **Competent &amp; Professional** — Years of hands-on expertise across global visa categories.
+- **High Rate of Success** — Thousands of candidates assisted in filing successful visa applications.
+- **Dedicated Counsellor** — A dedicated immigration counsellor assigned to guide you personally at every step.
+- **Rapid Documentation** — Centralized, secure document handling that keeps your application moving smoothly.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## How to Contact Us
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Ready to start your visa journey or book a **Free Consultation**? Reach out to our team directly:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Channel | Details |
+| :--- | :--- |
+| **Phone** | `+91-9769601410` |
+| **WhatsApp** | `+91-9769601410` ([Chat on WhatsApp](https://wa.me/9769601410)) |
+| **Email** | [info@ivaasoutsourcing.com](mailto:info@ivaasoutsourcing.com) |
+| **Instagram** | [@ivaas_outsourcing](https://www.instagram.com/ivaas_outsourcing/) |
+| **Offices** | **Delhi, India** &bull; **Toronto, Canada** |
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<div align="center">
+  <sub>© Ivaas Outsourcing. All rights reserved.</sub>
+</div>
